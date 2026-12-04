@@ -20,6 +20,7 @@ export type Database = {
           expires_at: string
           id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           expires_at: string
@@ -43,6 +44,7 @@ export type Database = {
           user_id: string
           video_id: string
         }
+        ComputedFields: never
         Insert: {
           channel_title?: string | null
           created_at?: string
@@ -72,6 +74,7 @@ export type Database = {
           liker_id: string
           request_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -101,6 +104,7 @@ export type Database = {
           display_name: string
           id: string
         }
+        ComputedFields: never
         Insert: {
           card_code?: string
           created_at?: string
@@ -130,6 +134,7 @@ export type Database = {
           user_id: string | null
           video_id: string
         }
+        ComputedFields: never
         Insert: {
           channel_title?: string | null
           created_at?: string
@@ -170,6 +175,7 @@ export type Database = {
           updated_at: string
           volume: number
         }
+        ComputedFields: never
         Insert: {
           external?: boolean
           id?: boolean
@@ -224,7 +230,7 @@ export type Database = {
         }[]
       }
       my_singer_stats: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           likes: number
           performances: number
